@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sri Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f2f5f9;
+            color: #333;
+        }
+        header {
+            background: linear-gradient(135deg, #2a2a72, #009ffd);
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+        header h1 {
+            font-size: 42px;
+            font-weight: 700;
+        }
+        header p {
+            font-size: 18px;
+            margin-top: 10px;
+        }
+        nav {
+            background: #1f1f1f;
+            padding: 12px;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 35px;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+        nav ul li a:hover {
+            color: #009ffd;
+        }
+        section {
+            padding: 60px;
+            max-width: 1100px;
+            margin: auto;
+            text-align: center;
+        }
+        h2 {
+            font-size: 32px;
+            margin-bottom: 25px;
+            color: #2a2a72;
+        }
+        #about p {
+            font-size: 18px;
+            line-height: 1.6;
+        }
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+        .project-card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            transition: 0.3s;
+        }
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+        }
+        .project-card h3 {
+            color: #009ffd;
+            margin-bottom: 12px;
+        }
+        #certificates ul {
+            list-style: none;
+            font-size: 18px;
+            line-height: 1.9;
+        }
+        #contact p {
+            font-size: 20px;
+            margin-top: 10px;
+        }
+        footer {
+            background: #1f1f1f;
+            color: white;
+            text-align: center;
+            padding: 18px;
+            font-size: 14px;
+            margin-top: 60px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Hi, I'm Sri 👋</h1>
+    <p>Student at SKASC | Web Development Enthusiast</p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certificates">Certificates</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>Hello! I am <strong>Sri</strong>, a passionate learner exploring the world of technology and web development. I love creating clean, user-friendly websites and working on innovative tech projects. I believe in continuous learning, creativity, and problem-solving.</p>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+        <div class="project-card">
+            <h3>Real Estate Web Application</h3>
+            <p>Developed a responsive real estate web application for property buying and renting using modern web technologies.</p>
+        </div>
+        <div class="project-card">
+            <h3>Portfolio Website</h3>
+            <p>Designed and built a personal portfolio showcasing certificates, skills, and projects.</p>
+        </div>
+        <div class="project-card">
+            <h3>Student Management System</h3>
+            <p>Created a system to manage student data, attendance, and academic records efficiently.</p>
+        </div>
+    </div>
+</section>
+
+<section id="certificates">
+    <h2>Certificates</h2>
+    <ul>
+        <li>✅ NPTEL Certification</li>
+        <li>✅ Spoken Tutorial Certification</li>
+        <li>✅ Java Certification</li>
+    </ul>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: <strong>srijasivaraj316@gmail.com</strong></p>
+</section>
+
+<footer>
+    <p>&copy; 2025 Sri | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
